@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",Output Y = 1,Manual Boolean evaluation: Y = NOT(0) AND 1 AND 1 AND 1 = 1,PASS - manual logic check,Manual calculation using Y = NOT(reset) AND enable AND input_a AND input_b
+T02,"Missing input: input_a is empty; reset=0, enable=1, input_b=1",Missing input should be detected; do not calculate an output,Empty Input A detected during manual inspection,PASS - Manual validation,"	T02_Missing_Input_Check"
+T03,"Constraint violation: input_xa=2; reset=0, enable=1, input_b=1",Reject input_a because permitted binary values are 0 and 1,Input A = 2 identified as invalid during manual inspection,"	PASS - Manual validation","	T03_Invalid_Input_Check"
